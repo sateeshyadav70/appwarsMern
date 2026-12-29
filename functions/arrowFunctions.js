@@ -9,10 +9,10 @@ greet()*/
 
 
 
-/*const greet=()=>{
+const greet=()=>{
   console.log("welcome");
 };
-greet()*/
+greet()
 
 
 /*const add=a=>a+a;
@@ -276,10 +276,50 @@ const second=makeCounter()
 const third=makeCounter()
 console.log(first(),first(),first(),second(),second(),third());*/
 
-
+/*
 
 function calculateTotal(price,quantity){
   const total=price*quantity
   return total
 }
-const bill=calculateTotal(500,2)
+const bill=calculateTotal(500,2)*/
+
+/*
+function outer(){
+ let  name="sateesh"
+
+
+  function inner(){
+    console.log(name);
+
+  }
+  return inner
+}
+const result=outer();
+result()*/
+/*
+
+function createCounter(){
+  let count=0;
+
+
+  return function(){
+    count++;
+    return count 
+  }
+};
+const counter=createCounter()
+
+console.log(counter());
+console.log(counter());*/
+
+
+
+function proccessUseer(name, callback){
+  console.log("processing user", name);
+  callback(name)
+}
+function welcome(name){
+  console.log(`welcome ${name}`);
+}
+proccessUseer("sateesh",welcome)
